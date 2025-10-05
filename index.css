@@ -1,0 +1,44 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-width: 320px;
+    background-color: rgb(187, 183, 183);
+}
+
+#loginTitle {
+    margin: 1rem auto 1rem auto;
+}
+
+#contenedorLogin {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    height: 20rem;
+    margin: 3rem auto;
+    background-color: rgb(247, 247, 247);
+}
+
+#loginForm {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    margin: 0 auto;
+}
+
+input {
+    padding: 0.5rem 0.1rem;
+}
+
+#labelPswrd {
+    padding-top: 1rem;
+}
+
+#loginButton {
+    margin: 0 auto;
+    margin-top: 1.5rem;
+    padding: 0.4rem 2rem;
+}
